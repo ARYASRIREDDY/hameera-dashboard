@@ -1,0 +1,7 @@
+Cause Variable,Effect,F-Statistic,p-value,Causal
+lag_7 Sales,Total Sales,24.5,0.0,Yes
+lag_14 Sales,Total Sales,8.87,0.0029,Yes
+SNAP Flag,Total Sales,16.2,0.0001,Yes
+Has Event,Total Sales,1.94,0.1636,No
+Day of Week,Total Sales,17.33,0.0,Yes
+Month,Total Sales,1.05,0.3067,No

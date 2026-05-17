@@ -1,0 +1,3 @@
+Region,RMSE,MAE,R2
+M5 (Walmart – Train),14357.87,1800.0,0.87
+Favorita (Ecuador – Unseen),16942.29,2052.0,0.809
